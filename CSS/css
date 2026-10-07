@@ -1,0 +1,74 @@
+/* =========================
+   NAVBAR LINKS EFFECT
+========================= */
+
+.navbar{
+    transition: all 0.3s ease;
+}
+
+.navbar-brand{
+    font-size: 1.5rem;
+    transition: 0.3s ease;
+}
+
+.navbar-brand:hover{
+    transform: scale(1.05);
+    color: #ff4f8b !important;
+}
+
+/* Liens navbar */
+.navbar-nav .nav-link{
+    position: relative;
+    margin-left: 15px;
+    font-weight: 500;
+    transition: all 0.3s ease;
+    color: #222 !important;
+}
+
+/* Hover */
+.navbar-nav .nav-link:hover{
+    color: #ff4f8b !important;
+    transform: translateY(-2px);
+}
+
+/* Ligne animée sous le bouton */
+.navbar-nav .nav-link::after{
+    content: '';
+    position: absolute;
+    left: 0;
+    bottom: -5px;
+    width: 0%;
+    height: 3px;
+    background: #ff4f8b;
+    border-radius: 20px;
+    transition: width 0.3s ease;
+}
+
+.navbar-nav .nav-link:hover::after{
+    width: 100%;
+}
+
+/* Bouton sélectionné */
+.navbar-nav .nav-link.active{
+    color: #ff4f8b !important;
+    font-weight: 700;
+}
+
+.navbar-nav .nav-link.active::after{
+    width: 100%;
+}
+
+/* Bouton menu mobile */
+.navbar-toggler{
+    border: none;
+    transition: 0.3s ease;
+}
+
+.navbar-toggler:hover{
+    transform: rotate(5deg) scale(1.05);
+}
+
+/* Animation globale navbar */
+.navbar:hover{
+    box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+}

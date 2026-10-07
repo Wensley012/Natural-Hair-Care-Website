@@ -1,0 +1,445 @@
+
+/* =========================
+   VARIABLES
+========================= */
+
+:root{
+
+    --rose:#ff4f8b;
+    --rose-dark:#d91b68;
+    --rose-light:#ffe6ef;
+
+    --text:#3d2330;
+    --muted:#7c6670;
+
+    --white:#ffffff;
+    --bg:#fff9fc;
+
+    --gradient:
+    linear-gradient(135deg,#ff4f8b,#ff7ca8);
+
+}
+
+/* =========================
+   BODY
+========================= */
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    background:var(--bg);
+
+    font-family:'Outfit',sans-serif;
+
+    color:var(--text);
+
+    overflow-x:hidden;
+}
+
+/* =========================
+   TITRES
+========================= */
+
+h1,h2,h3,h4,h5,h6{
+
+    font-family:'Cormorant Garamond',serif;
+
+    color:var(--rose-dark);
+
+    font-weight:700;
+
+    letter-spacing:1px;
+}
+
+/* =========================
+   PARAGRAPHES
+========================= */
+
+p,
+.card-text,
+.nav-link,
+.lead{
+
+    color:var(--muted);
+
+    font-size:1.05rem;
+
+    font-weight:400;
+
+    line-height:1.8;
+}
+
+/* =========================
+   NAVBAR
+========================= */
+
+.navbar{
+
+    background:rgba(255,255,255,0.96);
+
+    backdrop-filter:blur(12px);
+
+    box-shadow:
+    0 5px 25px rgba(255,79,139,0.08);
+
+    padding:15px 0;
+}
+
+/* =========================
+   LOGO
+========================= */
+
+.navbar-brand{
+
+    font-family:'Cormorant Garamond',serif;
+
+    color:var(--rose-dark) !important;
+
+    font-size:2.2rem;
+
+    font-weight:700;
+
+    transition:0.3s ease;
+}
+
+.navbar-brand:hover{
+
+    color:var(--rose) !important;
+
+    transform:scale(1.03);
+}
+
+/* =========================
+   LIENS NAVBAR
+========================= */
+
+.nav-link{
+
+    position:relative;
+
+    margin-left:18px;
+
+    color:#7b5667 !important;
+
+    font-weight:600;
+
+    text-transform:uppercase;
+
+    letter-spacing:1px;
+
+    font-size:0.9rem;
+
+    transition:0.3s ease;
+}
+
+/* HOVER */
+
+.nav-link:hover{
+
+    color:var(--rose) !important;
+}
+
+/* LIGNE ANIMÉE */
+
+.nav-link::after{
+
+    content:'';
+
+    position:absolute;
+
+    width:0%;
+
+    height:2px;
+
+    left:0;
+
+    bottom:-6px;
+
+    background:var(--gradient);
+
+    border-radius:50px;
+
+    transition:0.35s ease;
+}
+
+.nav-link:hover::after{
+
+    width:100%;
+}
+
+/* =========================
+   HERO
+========================= */
+
+.hero{
+
+    min-height:92vh;
+
+    display:flex;
+
+    align-items:center;
+
+    background:#fdf7fa;
+}
+
+/* TITRE HERO */
+
+.hero h1{
+
+    font-size:5rem;
+
+    line-height:1.1;
+
+    color:var(--rose-dark);
+
+    margin-bottom:25px;
+}
+
+/* TEXTE HERO */
+
+.hero p{
+
+    font-size:1.15rem;
+
+    color:#705966;
+
+    max-width:650px;
+}
+
+/* =========================
+   IMAGE HERO
+========================= */
+
+.hero img{
+
+    border-radius:20px;
+
+    box-shadow:
+    0 20px 60px rgba(0,0,0,0.12);
+}
+
+/* =========================
+   BOUTONS
+========================= */
+
+.hero-btn,
+.btn-dark{
+
+    background:var(--gradient);
+
+    border:none !important;
+
+    border-radius:60px;
+
+    color:white !important;
+
+    padding:14px 35px;
+
+    font-weight:600;
+
+    letter-spacing:0.5px;
+
+    transition:0.35s ease;
+
+    box-shadow:
+    0 10px 25px rgba(255,79,139,0.25);
+}
+
+/* HOVER BOUTON */
+
+.hero-btn:hover,
+.btn-dark:hover{
+
+    transform:
+    translateY(-5px)
+    scale(1.02);
+
+    background:
+    linear-gradient(135deg,#e91e63,#ff4f8b);
+
+    box-shadow:
+    0 20px 40px rgba(255,79,139,0.35);
+}
+
+/* =========================
+   OUTLINE BUTTON
+========================= */
+
+.btn-outline-dark{
+
+    border:2px solid var(--rose) !important;
+
+    color:var(--rose-dark) !important;
+
+    border-radius:60px;
+
+    padding:14px 35px;
+
+    font-weight:600;
+
+    transition:0.3s ease;
+
+    background:white;
+}
+
+/* HOVER */
+
+.btn-outline-dark:hover{
+
+    background:var(--rose-light);
+
+    color:var(--rose-dark) !important;
+
+    transform:translateY(-4px);
+
+    border-color:var(--rose-dark) !important;
+}
+
+/* =========================
+   CARDS
+========================= */
+
+.card{
+
+    border:none;
+
+    border-radius:28px;
+
+    overflow:hidden;
+
+    background:white;
+
+    transition:0.35s ease;
+
+    box-shadow:
+    0 10px 30px rgba(255,79,139,0.08);
+}
+
+/* HOVER CARD */
+
+.card:hover{
+
+    transform:translateY(-10px);
+
+    box-shadow:
+    0 25px 50px rgba(255,79,139,0.18);
+}
+
+/* IMAGE CARD */
+
+.card img{
+
+    height:300px;
+
+    object-fit:cover;
+
+    transition:0.4s ease;
+}
+
+/* ZOOM IMAGE */
+
+.card:hover img{
+
+    transform:scale(1.05);
+}
+
+/* TITRE CARD */
+
+.card-title{
+
+    color:var(--rose-dark);
+
+    font-family:'Cormorant Garamond',serif;
+
+    font-size:1.8rem;
+}
+
+/* =========================
+   FORMULAIRE
+========================= */
+
+form.shadow{
+
+    background:white;
+
+    border-radius:30px;
+
+    box-shadow:
+    0 15px 45px rgba(255,79,139,0.12) !important;
+}
+
+/* INPUT */
+
+.form-control{
+
+    border-radius:18px;
+
+    padding:14px 18px;
+
+    border:1px solid #f5c8d8;
+
+    font-family:'Outfit',sans-serif;
+}
+
+/* FOCUS */
+
+.form-control:focus{
+
+    border-color:var(--rose);
+
+    box-shadow:
+    0 0 0 0.2rem rgba(255,79,139,0.15);
+}
+
+/* =========================
+   LIST GROUP
+========================= */
+
+.list-group-item{
+
+    border:none;
+
+    border-radius:16px;
+
+    margin-bottom:12px;
+
+    background:white;
+
+    box-shadow:
+    0 8px 22px rgba(255,79,139,0.08);
+
+    transition:0.3s ease;
+}
+
+/* HOVER */
+
+.list-group-item:hover{
+
+    transform:translateX(5px);
+
+    background:var(--rose-light);
+}
+
+/* =========================
+   SCROLLBAR
+========================= */
+
+::-webkit-scrollbar{
+
+    width:10px;
+}
+
+::-webkit-scrollbar-thumb{
+
+    background:var(--gradient);
+
+    border-radius:50px;
+}
+
+::-webkit-scrollbar-track{
+
+    background:#fff0f5;
+}
+
