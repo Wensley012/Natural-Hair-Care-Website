@@ -591,6 +591,7 @@
     }
 }
 
+
 /* =========================
    ACCESSIBILITE
 ========================= */
@@ -599,16 +600,69 @@
 and (prefers-reduced-motion: reduce) {
 
     html {
-
         scroll-behavior: auto;
     }
 
     *,
     *::before,
     *::after {
-
         transition: none !important;
-
         animation: none !important;
     }
 }
+
+/* =========================
+   CORRECTIONS MOBILE
+========================= */
+
+@media (max-width: 767px) {
+
+    .mobile-dock {
+        display: grid !important;
+        position: fixed !important;
+        bottom: 0;
+        left: 0;
+        right: 0;
+        z-index: 9999;
+        background: #ffffff;
+    }
+
+    .hero .mobile-headline {
+        font-size: clamp(2rem, 8vw, 3rem) !important;
+        color: white !important;
+    }
+
+    .hero .hero-copy > h1.d-none {
+        display: none !important;
+    }
+
+    .hero .mobile-headline {
+        display: block !important;
+    }
+
+    .navbar-brand {
+        font-size: 2rem !important;
+    }
+
+    .navbar-brand > .d-none {
+        display: none !important;
+    }
+}
+
+@media (max-width: 767px) {
+
+    .mobile-dock {
+        display: grid !important;
+        position: fixed !important;
+        bottom: 0;
+        left: 0;
+        right: 0;
+        z-index: 9999;
+        background: #ffffff;
+    }
+
+    .hero .mobile-headline {
+        font-size: clamp(2rem, 8vw, 3rem) !important;
+        color: white !important;
+        }
+}  
